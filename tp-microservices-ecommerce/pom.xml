@@ -18,6 +18,11 @@
 
     <modules>
         <module>discovery-service</module>
+        <module>config-service</module>
+        <module>customer-service</module>
+        <module>inventory-service</module>
+        <module>billing-service</module>
+        <module>gateway-service</module>
     </modules>
 
     <properties>
